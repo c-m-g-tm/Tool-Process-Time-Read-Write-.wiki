@@ -1,5 +1,8 @@
 Welcome to the Tool-Process-Time-Read-Write- wiki!
 
+![ToolDataLesenSchreibenSchrittStart](https://github.com/user-attachments/assets/7a396cd7-4be9-4b6a-9e09-af8709709f6c)
+
+
 Beispiel File mpf:
 -------------------------------------------------------------
 
